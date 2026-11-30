@@ -1,0 +1,20 @@
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b1020;
+  --bg-elevated: #111833;
+  --surface: #151d3b;
+  --surface-hover: #1b2547;
+  --border: #263056;
+  --text: #f3f5fb;
+  --text-muted: #a9b4d0;
+  --accent: #818cf8;
+  --accent-strong: #6366f1;
+  --accent-2: #a78bfa;
+  --on-accent: #0b1020;
+  --gradient-accent: linear-gradient(135deg, #6366f1, #8b5cf6);
+  --focus-ring: #a5b4fc;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 30%);
+  --shadow-md: 0 8px 24px rgb(0 0 0 / 35%);
+  --nav-bg: rgb(11 16 32 / 85%);
+}

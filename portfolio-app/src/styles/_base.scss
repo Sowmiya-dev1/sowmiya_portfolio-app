@@ -1,0 +1,142 @@
+@use 'mixins' as *;
+
+html {
+  scroll-padding-top: var(--navbar-h);
+
+  @media (prefers-reduced-motion: no-preference) {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.scroll-locked {
+  overflow: hidden;
+}
+
+h1, h2, h3, h4 {
+  line-height: 1.2;
+  color: var(--text);
+}
+
+h1 { font-size: var(--fs-h1); }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); }
+
+p { color: var(--text-muted); }
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+img, video, svg {
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  @include focus-ring;
+}
+
+.container-app {
+  @include container;
+}
+
+.section {
+  padding-block: var(--space-6);
+  scroll-margin-top: var(--navbar-h);
+
+  @include respond($bp-md) {
+    padding-block: var(--space-7);
+  }
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: var(--space-3);
+  z-index: calc(var(--z-nav) + 1);
+  padding: var(--space-2) var(--space-3);
+  background: var(--accent-strong);
+  color: #fff;
+  border-radius: var(--radius-sm);
+
+  &:focus {
+    top: var(--space-2);
+  }
+}
+
+.tap-44 {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.btn-app {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: 0.6rem 1.25rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background var(--dur-fast), border-color var(--dur-fast), transform var(--dur-fast);
+
+  &:hover {
+    background: var(--surface-hover);
+    border-color: var(--accent);
+  }
+
+  &--primary {
+    background: var(--gradient-accent);
+    border-color: transparent;
+    color: #fff;
+
+    &:hover {
+      background: var(--gradient-accent);
+      filter: brightness(1.1);
+    }
+  }
+}
+
+// Reveal on scroll (see RevealOnScrollDirective)
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity var(--dur-med) var(--ease), transform var(--dur-med) var(--ease);
+
+  &.reveal--in {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@include reduced-motion {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

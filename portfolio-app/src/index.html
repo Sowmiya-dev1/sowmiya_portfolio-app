@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <title>Sowmiya Krishnan | Software Developer, Angular Developer and UI Designer</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sowmiya Krishnan is a software developer and UI designer. Angular, enterprise and healthcare web applications, AI-assisted engineering and a design portfolio.">
+  <meta name="author" content="Sowmiya Krishnan">
+  <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f8fc" media="(prefers-color-scheme: light)">
+
+  <!-- TODO: confirm the final public URL (see CONTENT_TODO.md) -->
+  <link rel="canonical" href="https://sowmiya-dev1.github.io/sowmiya_portfolio/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sowmiya Krishnan">
+  <meta property="og:title" content="Sowmiya Krishnan | Software Developer, Angular Developer and UI Designer">
+  <meta property="og:description" content="Software developer and UI designer: Angular, enterprise applications and a design portfolio.">
+  <meta property="og:url" content="https://sowmiya-dev1.github.io/sowmiya_portfolio/">
+  <meta property="og:image" content="https://sowmiya-dev1.github.io/sowmiya_portfolio/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sowmiya Krishnan | Software Developer, Angular Developer and UI Designer">
+  <meta name="twitter:description" content="Software developer and UI designer: Angular, enterprise applications and a design portfolio.">
+  <meta name="twitter:image" content="https://sowmiya-dev1.github.io/sowmiya_portfolio/og-image.png">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Sets the theme before first paint to avoid a flash. -->
+  <script>
+    (function () {
+      var t = 'dark';
+      try {
+        var s = localStorage.getItem('theme');
+        if (s === 'dark' || s === 'light') {
+          t = s;
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+          t = 'light';
+        }
+      } catch (e) {}
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.setAttribute('data-bs-theme', t);
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sowmiya Krishnan",
+    "jobTitle": "Software Developer",
+    "description": "Software developer and UI designer working with Angular, enterprise and healthcare web applications.",
+    "url": "https://sowmiya-dev1.github.io/sowmiya_portfolio/",
+    "email": "mailto:sowmiyak987@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/sowmiya-krishnan-9b2a2a219",
+      "https://github.com/Sowmiya-dev1"
+    ]
+  }
+  </script>
+
+  <!-- Google Analytics (loaded asynchronously) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TLHMYK6PTK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-TLHMYK6PTK');
+  </script>
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>

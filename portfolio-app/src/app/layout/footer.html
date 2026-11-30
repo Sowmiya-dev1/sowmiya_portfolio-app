@@ -1,0 +1,24 @@
+<footer class="footer">
+  <div class="container-app inner">
+    <div>
+      <p class="name">{{ name }}</p>
+      <p class="title">{{ title }}</p>
+    </div>
+    <ul class="social">
+      <li>
+        <a [href]="contact.linkedin" target="_blank" rel="noopener noreferrer">
+          <i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn
+        </a>
+      </li>
+      <li>
+        <a [href]="contact.github" target="_blank" rel="noopener noreferrer">
+          <i class="bi bi-github" aria-hidden="true"></i> GitHub
+        </a>
+      </li>
+    </ul>
+  </div>
+  <div class="container-app bottom">
+    <p>&copy; {{ year }} {{ name }}</p>
+    <a href="#home" class="to-top"><i class="bi bi-arrow-up" aria-hidden="true"></i> Back to top</a>
+  </div>
+</footer>

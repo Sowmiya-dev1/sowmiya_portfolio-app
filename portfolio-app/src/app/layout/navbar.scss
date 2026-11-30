@@ -1,0 +1,148 @@
+@use 'mixins' as *;
+
+.navbar-app {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-nav);
+  height: var(--navbar-h);
+  background: var(--nav-bg);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(10px);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.mark {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background: var(--gradient-accent);
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.brand-name {
+  display: none;
+
+  @include respond($bp-sm) {
+    display: inline;
+  }
+}
+
+.links {
+  position: absolute;
+  top: var(--navbar-h);
+  left: 0;
+  right: 0;
+  display: none;
+  padding: var(--space-3);
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border);
+
+  &.open {
+    display: block;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a:not(.btn-app) {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 var(--space-3);
+    border-radius: var(--radius-sm);
+    color: var(--text-muted);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color var(--dur-fast), background var(--dur-fast);
+
+    &:hover {
+      color: var(--text);
+      background: var(--surface-hover);
+    }
+
+    &.active {
+      color: var(--accent);
+      background: var(--surface);
+    }
+  }
+
+  .resume-item {
+    margin-top: var(--space-2);
+  }
+
+  @include respond($bp-lg) {
+    position: static;
+    display: block;
+    padding: 0;
+    background: none;
+    border: 0;
+
+    ul {
+      flex-direction: row;
+      align-items: center;
+    }
+
+    a:not(.btn-app) {
+      padding: 0 0.7rem;
+      font-size: 0.95rem;
+    }
+
+    .resume-item {
+      margin: 0 0 0 var(--space-2);
+    }
+  }
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.icon-btn {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 1.1rem;
+  cursor: pointer;
+
+  &:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+}
+
+.menu-btn {
+  @include respond($bp-lg) {
+    display: none;
+  }
+}

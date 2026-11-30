@@ -1,0 +1,432 @@
+[
+  {
+    "name": "no horizontal scroll 360px dark",
+    "ok": true,
+    "detail": "{\"sw\":360,\"iw\":360,\"bsw\":360}"
+  },
+  {
+    "name": "theme applied 360px dark",
+    "ok": true,
+    "detail": "dark"
+  },
+  {
+    "name": "touch targets >=44px (buttons/nav, mobile)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "no horizontal scroll 375px dark",
+    "ok": true,
+    "detail": "{\"sw\":375,\"iw\":375,\"bsw\":375}"
+  },
+  {
+    "name": "theme applied 375px dark",
+    "ok": true,
+    "detail": "dark"
+  },
+  {
+    "name": "touch targets >=44px (buttons/nav, mobile)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "no horizontal scroll 390px dark",
+    "ok": true,
+    "detail": "{\"sw\":390,\"iw\":390,\"bsw\":390}"
+  },
+  {
+    "name": "theme applied 390px dark",
+    "ok": true,
+    "detail": "dark"
+  },
+  {
+    "name": "touch targets >=44px (buttons/nav, mobile)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "no horizontal scroll 768px dark",
+    "ok": true,
+    "detail": "{\"sw\":768,\"iw\":768,\"bsw\":768}"
+  },
+  {
+    "name": "theme applied 768px dark",
+    "ok": true,
+    "detail": "dark"
+  },
+  {
+    "name": "no horizontal scroll 1024px dark",
+    "ok": true,
+    "detail": "{\"sw\":1024,\"iw\":1024,\"bsw\":1024}"
+  },
+  {
+    "name": "theme applied 1024px dark",
+    "ok": true,
+    "detail": "dark"
+  },
+  {
+    "name": "no horizontal scroll 1440px dark",
+    "ok": true,
+    "detail": "{\"sw\":1440,\"iw\":1440,\"bsw\":1440}"
+  },
+  {
+    "name": "theme applied 1440px dark",
+    "ok": true,
+    "detail": "dark"
+  },
+  {
+    "name": "no horizontal scroll 360px light",
+    "ok": true,
+    "detail": "{\"sw\":360,\"iw\":360,\"bsw\":360}"
+  },
+  {
+    "name": "theme applied 360px light",
+    "ok": true,
+    "detail": "light"
+  },
+  {
+    "name": "no horizontal scroll 375px light",
+    "ok": true,
+    "detail": "{\"sw\":375,\"iw\":375,\"bsw\":375}"
+  },
+  {
+    "name": "theme applied 375px light",
+    "ok": true,
+    "detail": "light"
+  },
+  {
+    "name": "no horizontal scroll 390px light",
+    "ok": true,
+    "detail": "{\"sw\":390,\"iw\":390,\"bsw\":390}"
+  },
+  {
+    "name": "theme applied 390px light",
+    "ok": true,
+    "detail": "light"
+  },
+  {
+    "name": "no horizontal scroll 768px light",
+    "ok": true,
+    "detail": "{\"sw\":768,\"iw\":768,\"bsw\":768}"
+  },
+  {
+    "name": "theme applied 768px light",
+    "ok": true,
+    "detail": "light"
+  },
+  {
+    "name": "no horizontal scroll 1024px light",
+    "ok": true,
+    "detail": "{\"sw\":1024,\"iw\":1024,\"bsw\":1024}"
+  },
+  {
+    "name": "theme applied 1024px light",
+    "ok": true,
+    "detail": "light"
+  },
+  {
+    "name": "no horizontal scroll 1440px light",
+    "ok": true,
+    "detail": "{\"sw\":1440,\"iw\":1440,\"bsw\":1440}"
+  },
+  {
+    "name": "theme applied 1440px light",
+    "ok": true,
+    "detail": "light"
+  },
+  {
+    "name": "nav click scrolls and highlights Skills",
+    "ok": true,
+    "detail": "active=Skills y=3366"
+  },
+  {
+    "name": "scroll-spy Design Portfolio",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "theme switch toggles + persists",
+    "ok": true,
+    "detail": "dark->light,light"
+  },
+  {
+    "name": "theme persists after reload",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "filters present",
+    "ok": true,
+    "detail": "All Designs,Branding,Graphic Design,Social Media,Video"
+  },
+  {
+    "name": "filter counts",
+    "ok": true,
+    "detail": "{\"All Designs\":13,\"Branding\":4,\"Graphic Design\":5,\"Social Media\":3,\"Video\":1}"
+  },
+  {
+    "name": "lightbox opens",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "lightbox arrow keys",
+    "ok": true,
+    "detail": "1 / 12 2 / 12 1 / 12"
+  },
+  {
+    "name": "lightbox next button",
+    "ok": true,
+    "detail": "2 / 12"
+  },
+  {
+    "name": "lightbox focus trap",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "lightbox Esc closes",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "lightbox close button",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "8 project cards",
+    "ok": true,
+    "detail": "8"
+  },
+  {
+    "name": "project modal opens",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "project modal focus trap",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "project modal Esc closes",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "project modal close button",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile menu hidden initially",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile menu opens",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile menu link scrolls & closes menu",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mobile menu Esc closes",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "lightbox no overflow mobile",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "modal no overflow mobile",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "all 22 local asset URLs return 200",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "no broken <img> after scroll",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "all images have alt attr",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "external links rel noopener noreferrer (4 links)",
+    "ok": true,
+    "detail": "[]"
+  },
+  {
+    "name": "target=_blank links safe",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "resume PDF 200 + pdf type",
+    "ok": true,
+    "detail": "application/pdf"
+  },
+  {
+    "name": "resume download link present",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "video has controls + preload metadata",
+    "ok": true,
+    "detail": "{\"c\":true,\"p\":\"metadata\"}"
+  },
+  {
+    "name": "13 designs titles present",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "Corona Project label",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "no \"Dring\" typo",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "education + certificates",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "skills retained (jQuery/JSON/Swagger included)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "primary email mailto",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "secondary email mailto",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "emails visible as text",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "LinkedIn link",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GitHub link",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "6+ years positioning",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "no phone / location",
+    "ok": true,
+    "detail": "text scan (employer/institution locations excluded)"
+  },
+  {
+    "name": "phone not in html/meta/json-ld",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "client name not shown",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "forbidden strings absent (client, tool, phones, old figures)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "80% engagement shown on Shalomooty entry",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "no coming-soon placeholder",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "GA tag present",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "single H1",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "section order",
+    "ok": true,
+    "detail": "home,about,experience,skills,projects,design,capabilities,education,contact"
+  },
+  {
+    "name": "lightbox and thumbnail share one (blurred) file: Shalom Banner",
+    "ok": true,
+    "detail": "images/design/shalom_banner.png | images/design/shalom_banner.png"
+  },
+  {
+    "name": "lightbox and thumbnail share one (blurred) file: Home Furnishings Banner",
+    "ok": true,
+    "detail": "images/design/home_furnishings_banner-1600.webp | images/design/home_furnishings_banner-1600.webp"
+  },
+  {
+    "name": "lightbox and thumbnail share one (blurred) file: Craft Bazaar Poster",
+    "ok": true,
+    "detail": "images/design/craft_bazaar_poster.jpg | images/design/craft_bazaar_poster.jpg"
+  },
+  {
+    "name": "lightbox and thumbnail share one (blurred) file: Winter Carnival Poster",
+    "ok": true,
+    "detail": "images/design/wintercarnival_poster.png | images/design/wintercarnival_poster.png"
+  },
+  {
+    "name": "lightbox and thumbnail share one (blurred) file: Sanitizer Holder Post",
+    "ok": true,
+    "detail": "images/design/sanitizerholder_post.png | images/design/sanitizerholder_post.png"
+  },
+  {
+    "name": "lightbox and thumbnail share one (blurred) file: Wall Hanging Post",
+    "ok": true,
+    "detail": "images/design/wallhanging_post.png | images/design/wallhanging_post.png"
+  },
+  {
+    "name": "no console errors",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "no failed (>=400) requests",
+    "ok": true,
+    "detail": ""
+  }
+]

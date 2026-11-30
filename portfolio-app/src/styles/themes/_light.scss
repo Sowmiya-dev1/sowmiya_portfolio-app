@@ -1,0 +1,19 @@
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f7f8fc;
+  --bg-elevated: #ffffff;
+  --surface: #ffffff;
+  --surface-hover: #f0f2fb;
+  --border: #dde1f0;
+  --text: #121830;
+  --text-muted: #4a5578;
+  --accent: #4338ca;
+  --accent-strong: #4f46e5;
+  --accent-2: #6d28d9;
+  --on-accent: #ffffff;
+  --gradient-accent: linear-gradient(135deg, #4f46e5, #7c3aed);
+  --focus-ring: #4338ca;
+  --shadow-sm: 0 1px 2px rgb(18 24 48 / 8%);
+  --shadow-md: 0 8px 24px rgb(18 24 48 / 12%);
+  --nav-bg: rgb(247 248 252 / 88%);
+}

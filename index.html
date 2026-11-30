@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TLHMYK6PTK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TLHMYK6PTK');
+</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <link rel="stylesheet" href="portfolio_css.css" />
+  <!-- Bootstrap CSS (v5) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Fontawsome css-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <!-- Devicon icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+</head>
+
+<body>
+  <div class="container main-block bg-container" style="max-width: 99vw !important; max-height: 99vh; margin-top: 0px;">
+    <div class="nav-div">
+      <nav>
+        <span class="btn menu-btn" onclick="showTab('home')"
+          style="color: rgb(0 0 0); text-decoration: unset; padding: 18px">Home</span>
+        <span class="btn menu-btn" onclick="showTab('about')"
+          style="color: rgb(0 0 0); text-decoration: unset; padding: 18px">About</span>
+        <span class="btn menu-btn" onclick="showTab('skills')"
+          style="color: rgb(0 0 0); text-decoration: unset; padding: 18px">Skills</span>
+        <span class="btn menu-btn" onclick="showTab('education')"
+          style="color: rgb(0 0 0); text-decoration: unset; padding: 18px">Education</span>
+        <span class="btn menu-btn" onclick="showTab('projects')"
+          style="color: rgb(0 0 0); text-decoration: unset; padding: 18px">Projects</span>
+        <span class="btn menu-btn" onclick="showTab('experience')"
+          style="color: rgb(0 0 0); text-decoration: unset; padding: 18px">
+          Experience
+        </span>
+        <span class="btn menu-btn" onclick="showTab('contact')"
+          style="color: rgb(0 0 0); text-decoration: unset; padding: 18px">Contact
+        </span>
+      </nav>
+    </div>
+    <!-- navigation tabs contents -->
+    <div class="tab-container">
+      <!-- Home tab contents -->
+      <div id="home" class="tab-content home-tab" style="display: block">
+        <div class="main-content">
+          <div class="fs-3 div1">Hi There, My name is</div>
+          <h1 class="text-center div2">Sowmiya Krishnan</h1>
+          <div class="content">I Am into Software Development</div>
+          <div class="nav-icon">
+            <!-- Navigation icons -->
+            <a href="https://www.linkedin.com/in/sowmiya-krishnan-9b2a2a219" target="_blank"
+              style="color: rgb(94 107 200)">
+              <i class="btn ln-btn fa-brands fa-linkedin fa-lg" title="LinkedIn" style="border: none"></i></a>
+            <a href="https://github.com" target="_blank" disabled
+              style="position: relative; top: 20px; color: rgb(94 107 200);right: 4px;">
+              <i class="btn git-btn fa-brands fa-github fa-lg" title="GitHub" style="border: none"></i></a>
+            <a href="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/SowmiyaKrishnan_Software_Developer_Resume.pdf" target="_blank"
+              style="position: relative; top: 38px; color: rgb(94 107 200);right: 7px;">
+              <i class="btn cv-btn fa-solid fa-file fa-lg" title="CV/Resume" style="border: none"></i></a>
+          </div>
+          <!-- Avatar image -->
+          <img
+            src="https://avataaars.io/?avatarStyle=Transparent&topType=LongHairStraight2&accessoriesType=Prescription02&hairColor=Black&facialHairType=Blank&clotheType=BlazerShirt&eyeType=Default&eyebrowType=DefaultNatural&mouthType=Default&skinColor=Light"
+            class="home-img" />
+        </div>
+      </div>
+      <!-- About tab contents -->
+      <div id="about" class="tab-content abt-tab">
+        <h2 style="justify-content: center; display: flex">About Me</h2><br>
+        <div class="pro-summary">
+          <h3>I'm Sowmiya</h3>
+          <h4>Software Developer</h4>
+          <p>
+            I'm a dedicated software developer with experience spanning front-end development, UI design, and backend
+            foundations. With expertise in technologies like JavaScript, TypeScript, and Elasticsearch, I bring a
+            versatile skill set to each project, crafting user-centered applications with a focus on performance and
+            usability. My hands-on experience includes developing scalable web applications, managing data with
+            Elasticsearch, and delivering user interfaces that balance aesthetics and functionality. Known for
+            adaptability and a commitment to continuous learning, I'm passionate about building impactful solutions and
+            eager to take on new challenges that push my skills forward.
+          </p>
+          <img
+            src="https://avataaars.io/?avatarStyle=Transparent&topType=LongHairStraight2&accessoriesType=Prescription02&hairColor=Black&facialHairType=Blank&clotheType=BlazerShirt&eyeType=Default&eyebrowType=DefaultNatural&mouthType=Default&skinColor=Light"
+            class="abt-img" />
+        </div>
+      </div>
+      <!-- Skills tab contents -->
+      <div id="skills" class="tab-content">
+        <h2 style="justify-content: center; display: flex">
+          My Skills & Abilities
+        </h2>
+        <div class="skill-icons">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+            class="icon-div" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" />
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularmaterial/angularmaterial-original.svg" />
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original-wordmark.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original-wordmark.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original-wordmark.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" />
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/elasticsearch/elasticsearch-original-wordmark.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original-wordmark.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg" />
+          <img src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/form_io.png" />
+          <img src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/web_server.png" />
+          <img src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/echart.png" />
+        </div>
+      </div>
+      <!-- Education tab contents -->
+      <div id="education" class="tab-content">
+        <h2 style="justify-content: center; display: flex">
+          My Education
+        </h2>
+        <div class="edu-div">
+          <h3>
+            Degree Education:
+          </h3>
+          <div>
+            <article class="degree">
+              <h3>Master of Science in Computer Science</h3>
+              <p>
+                <strong>Institution:</strong> Annamalai University, Tamil Nadu
+              </p>
+              <p>
+                <strong>Duration:</strong> 2023 – 2025
+            <!--   <span class="status">(In Progress)</span> -->
+              </p>
+            </article>
+            <article class="degree">
+              <h3>Bachelor of Science in Mathematics</h3>
+              <p>
+                <strong>Institution:</strong> Government Arts College, Ooty
+              </p>
+              <p><strong>Duration:</strong> 2017 – 2020</p>
+              <p><strong>Achievement:</strong> Graduated with First Class</p>
+            </article>
+          </div>
+        </div>
+        <div class="edu-div">
+          <h3>Certificate Courses:</h3>
+          <br>
+          <article class="course">
+            <h3>Web Designing Training</h3>
+            Completed a 3-month Web Designing course with an 'A' grade,
+            focusing on core skills for building responsive and interactive
+            web interfaces.
+          </article>
+          <hr class="hr-line">
+          <article class="course">
+            <h3>Typewriting (Tamil and English)</h3>
+            Certified in Senior Grade Typewriting in both Tamil and English,
+            achieving First Class with Distinction.
+          </article>
+          <hr class="hr-line">
+        </div>
+      </div>
+      <!-- Projects tab contents -->
+      <div id="projects" class="tab-content">
+        <h2 style="justify-content: center; display: flex">My Works</h2>
+        <div style="margin-left: 44px;">
+          <h3>Graphic Design Projects</h3>
+
+          <div class="image-grid">
+            <div class="image-container">
+              <img class="woody"
+                src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/woody_logo.png"
+                alt="Woody Logo" />
+              <div class="image-label">Woody Logo</div>
+            </div>
+            <div class="image-container">
+              <img
+                src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/christmas_greetings.png"
+                alt="Christmas Greetings" />
+              <div class="image-label">Christmas Greetings</div>
+            </div>
+            <div class="image-container">
+              <img src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/runtowin_poster.jpg"
+                alt="Corona Project" />
+              <div class="image-label">Corona Project</div>
+            </div>
+            <div class="image-container">
+              <img
+                src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/sanitizerholder_post.png"
+                alt="Sanitizer Holder Post" />
+              <div class="image-label">Sanitizer Holder Post</div>
+            </div>
+            <div class="image-container">
+              <img src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/sign_board.png"
+                alt="Sign Board" />
+              <div class="image-label">Sign Board</div>
+            </div>
+            <div class="image-container">
+              <img
+                src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/wintercarnival_poster.png"
+                alt="Winter Carnival Poster" />
+              <div class="image-label">Winter Carnival Poster</div>
+            </div>
+            <div class="image-container">
+              <img src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/soft_drink_logo.png"
+                alt="Soft Drink Logo" />
+              <div class="image-label">Soft Dring Logo</div>
+            </div>
+            <div class="image-container">
+              <img style="width:200px; height: 200px;"
+                src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/wallhanging_post.png"
+                alt="Wall Hanging Post" />
+              <div class="image-label">Wall Hanging Post</div>
+            </div>
+          </div>
+          <br>
+          <div class="image-grid2">
+            <div class="banner-div">
+              <img style="width: 486px; height: 269px;"
+                src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/home_furnishings_banner.png"
+                alt="Home Furnishings Banner" />
+              <center>
+                <div class="image-label">Home Furnishings Banner</div>
+              </center>
+            </div>
+            <div class="banner-div">
+              <img style="width: 486px; height: 269px;"
+                src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/shalom_banner.png"
+                alt="Shalom Banner" />
+              <center>
+                <div class="image-label">Shalom Banner</div>
+              </center>
+            </div>
+          </div>
+          <br>
+          <br>
+          <div class="image-grid3">
+            <div>
+              <img style="width: 486px; height: 269px; margin-left: 11px;"
+                src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/shalom_illustration.jpg"
+                alt="Shalom Logo Illustration" />
+              <center>
+                <div class="image-label">Shalom Logo Illustration</div>
+              </center>
+            </div>
+            <video controls style="pointer-events: auto; margin-left: 10px;">
+              <source
+                src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/ENVIRONMENTAL%20CONSULTANT%20(1).mp4"
+                type="video/mp4">
+              <source
+                src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/ENVIRONMENTAL%20CONSULTANT%20(1).ogg"
+                type="video/ogg">
+            </video>
+            <div class="image-label2" style="font-size: 14px;">Video Making Project</div>
+          </div>
+          <br>
+          <div class="image-container">
+            <img style="width: 311px"
+              src="https://raw.githubusercontent.com/Sowmiya-dev1/sowmiya_portfolio/main/graphic_designs/craft_bazaar_poster.jpg"
+              alt="Craft Bazaar Poster" />
+            <div class="image-label">Craft Bazaar Poster</div>
+          </div>
+        </div>
+      </div>
+      <!-- Experience tab contents -->
+      <div id="experience" class="tab-content">
+        <h2 style="justify-content: center; display: flex" >My Experience</h2>
+        <div class="timeline">
+          <div class="timeline-container left">
+            <div class="timeline-content">
+              <h3>2022-2024</h3>
+              <p>Software Developer</p>
+            </div>
+          </div>
+          <div class="timeline-container right">
+            <div class="timeline-content">
+              <h3>2020-2022</h3>
+              <p>UI Designer and Social Media Curator</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Contact tab contents -->
+      <div id="contact" class="tab-content">
+        <section class="contact-section">
+          <h2>Get In Touch</h2>
+          <div class="contact-container">
+            <!-- Contact Info -->
+            <div class="contact-info">
+              <ul>
+                <li><i class="fas fa-envelope"></i> <a href="mailto:sowmiyak987@gmail.com">sowmiyak987@gmail.com</a></li>
+                <li><i class="fas fa-phone"></i> <a href="tel:+91 9080730589">+91 9080730589</a></li>
+                </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+  <script src="portfolio_js.js"></script>
+</body>
+</html>
